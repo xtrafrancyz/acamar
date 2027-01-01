@@ -1,6 +1,6 @@
 module acamar
 
-go 1.16
+go 1.25.0
 
 require (
 	github.com/BurntSushi/toml v0.3.1
@@ -8,5 +8,5 @@ require (
 	github.com/go-sql-driver/mysql v1.6.0
 	github.com/google/uuid v1.1.1
 	github.com/jmoiron/sqlx v1.3.4
-	golang.org/x/text v0.3.8
+	golang.org/x/text v0.39.0
 )
